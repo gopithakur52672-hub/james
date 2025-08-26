@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Product • Offer Clone</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body data-page="product">
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">Offer Clone</div>
+        <nav class="nav-steps" aria-label="Checkout steps">
+          <div class="step active">Product</div>
+          <div class="step">Address</div>
+          <div class="step">Payment</div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="product">
+        <div class="product-media">
+          <div class="placeholder-img" role="img" aria-label="Product image"></div>
+        </div>
+        <div class="product-details">
+          <h1 id="product-title">Special Offer Product</h1>
+          <p class="price" id="product-price" data-price="1499">₹1,499</p>
+          <p class="subtitle">Limited-time online exclusive</p>
+
+          <div class="controls">
+            <label class="control">
+              <span class="label">Select Variant</span>
+              <select id="variant" class="select">
+                <option value="default" selected>Standard</option>
+                <option value="plus">Plus</option>
+                <option value="pro">Pro</option>
+              </select>
+            </label>
+
+            <label class="control">
+              <span class="label">Quantity</span>
+              <div class="qty">
+                <button type="button" class="qty-btn" data-action="dec" aria-label="Decrease quantity">−</button>
+                <input id="quantity" class="qty-input" type="number" min="1" value="1" inputmode="numeric" pattern="[0-9]*" />
+                <button type="button" class="qty-btn" data-action="inc" aria-label="Increase quantity">+</button>
+              </div>
+            </label>
+          </div>
+
+          <button id="addToAddress" class="btn btn-primary">Continue to Address</button>
+
+          <ul class="bullets">
+            <li>Fast shipping</li>
+            <li>Secure checkout</li>
+            <li>7-day return policy</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
