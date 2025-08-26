@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Address • Offer Clone</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body data-page="address">
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">Offer Clone</div>
+        <nav class="nav-steps" aria-label="Checkout steps">
+          <div class="step complete">Product</div>
+          <div class="step active">Address</div>
+          <div class="step">Payment</div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container grid-2">
+      <section class="card">
+        <h2 class="card-title">Shipping Address</h2>
+        <form id="addressForm" novalidate>
+          <div class="form-grid">
+            <label class="control">
+              <span class="label">Full Name</span>
+              <input name="fullName" type="text" required placeholder="e.g. Rahul Sharma" />
+              <span class="err" data-for="fullName"></span>
+            </label>
+            <label class="control">
+              <span class="label">Phone</span>
+              <input name="phone" type="tel" inputmode="tel" pattern="[0-9]{10}" required placeholder="10-digit number" />
+              <span class="err" data-for="phone"></span>
+            </label>
+            <label class="control">
+              <span class="label">Email (optional)</span>
+              <input name="email" type="email" placeholder="you@example.com" />
+              <span class="err" data-for="email"></span>
+            </label>
+            <label class="control span-2">
+              <span class="label">Address Line 1</span>
+              <input name="line1" type="text" required placeholder="House no., Street" />
+              <span class="err" data-for="line1"></span>
+            </label>
+            <label class="control span-2">
+              <span class="label">Address Line 2 (optional)</span>
+              <input name="line2" type="text" placeholder="Area, Landmark" />
+            </label>
+            <label class="control">
+              <span class="label">City</span>
+              <input name="city" type="text" required />
+              <span class="err" data-for="city"></span>
+            </label>
+            <label class="control">
+              <span class="label">State</span>
+              <input name="state" type="text" required />
+              <span class="err" data-for="state"></span>
+            </label>
+            <label class="control">
+              <span class="label">PIN Code</span>
+              <input name="zip" type="text" inputmode="numeric" pattern="[0-9]{6}" required placeholder="6-digit" />
+              <span class="err" data-for="zip"></span>
+            </label>
+            <label class="control">
+              <span class="label">Country</span>
+              <input name="country" type="text" required value="India" />
+              <span class="err" data-for="country"></span>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <a href="./index.html" class="btn btn-secondary">Back</a>
+            <button type="submit" class="btn btn-primary">Continue to Payment</button>
+          </div>
+        </form>
+      </section>
+
+      <aside class="card summary">
+        <h2 class="card-title">Order Summary</h2>
+        <div id="summary"></div>
+      </aside>
+    </main>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
